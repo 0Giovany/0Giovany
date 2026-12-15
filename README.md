@@ -34,8 +34,6 @@ Busco uma oportunidade de **estágio ou júnior em TI**.
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | [HelpDesk TI](../helpdesk-ti) | Sistema web de chamados com login por perfil, prioridade, SLA, histórico de comentários e dashboard | Python · Flask · SQLite · HTML/CSS |
-| [SOC Log Analyzer](../soc-log-analyzer) | Detecção de força bruta, password spraying, usuários inválidos e login root em logs de autenticação SSH, com relatório em terminal, JSON e HTML | Python |
-| [Bot do Discord](../discord-bot) | Bot de moderação e utilidades com comandos slash, sistema de tickets e painéis editáveis | Python · SQLite |
 
 ## Formação
 

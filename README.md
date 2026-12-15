@@ -34,6 +34,7 @@ Busco uma oportunidade de **estágio ou júnior em TI**.
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | [HelpDesk TI](../helpdesk-ti) | Sistema web de chamados com login por perfil, prioridade, SLA, histórico de comentários e dashboard | Python · Flask · SQLite · HTML/CSS |
+| [ITProjeto](../ITProjeto) | Sistema de cadastro de usuários e controle de acessos com validade, alertas e trilha de auditoria | Python · Flask · SQLite · HTML/CSS |
 
 ## GitHub em números
 

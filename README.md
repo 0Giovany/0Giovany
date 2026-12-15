@@ -35,6 +35,17 @@ Busco uma oportunidade de **estágio ou júnior em TI**.
 |---|---|---|
 | [HelpDesk TI](../helpdesk-ti) | Sistema web de chamados com login por perfil, prioridade, SLA, histórico de comentários e dashboard | Python · Flask · SQLite · HTML/CSS |
 
+## GitHub em números
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=0Giovany&show_icons=true&locale=pt-br&bg_color=12002B&title_color=E879F9&icon_color=BF00FF&text_color=E9D5FF&border_color=7C3AED" alt="Estatísticas do GitHub de Giovany" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0Giovany&layout=compact&locale=pt-br&bg_color=12002B&title_color=E879F9&text_color=E9D5FF&border_color=7C3AED" alt="Linguagens mais usadas" height="165">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=0Giovany&locale=pt_BR&background=12002B&border=7C3AED&stroke=BF00FF&ring=E879F9&fire=BF00FF&currStreakNum=FFFFFF&sideNums=E9D5FF&currStreakLabel=E879F9&sideLabels=C4B5FD&dates=A78BFA" alt="Sequência de contribuições" height="165">
+</p>
+
 ## Formação
 
 - **Bacharelado em Ciência da Computação** — Anhembi Morumbi · previsão de conclusão: 2º semestre de 2028

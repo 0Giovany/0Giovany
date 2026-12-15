@@ -39,12 +39,14 @@ Busco uma oportunidade de **estágio ou júnior em TI**.
 ## GitHub em números
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=0Giovany&show_icons=true&locale=pt-br&bg_color=12002B&title_color=E879F9&icon_color=BF00FF&text_color=E9D5FF&border_color=7C3AED" alt="Estatísticas do GitHub de Giovany" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0Giovany&layout=compact&locale=pt-br&bg_color=12002B&title_color=E879F9&text_color=E9D5FF&border_color=7C3AED" alt="Linguagens mais usadas" height="165">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=0Giovany&theme=2077" alt="Estatísticas do GitHub" width="32%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=0Giovany&theme=2077" alt="Linguagens por repositório" width="32%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=0Giovany&theme=2077&timeZone=America/Sao_Paulo" alt="Horários de commits" width="32%">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=0Giovany&locale=pt_BR&background=12002B&border=7C3AED&stroke=BF00FF&ring=E879F9&fire=BF00FF&currStreakNum=FFFFFF&sideNums=E9D5FF&currStreakLabel=E879F9&sideLabels=C4B5FD&dates=A78BFA" alt="Sequência de contribuições" height="165">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0Giovany&theme=2077" alt="Detalhes do perfil e contribuições" width="58%">
+  <img src="https://streak-stats.demolab.com/?user=0Giovany&locale=pt_BR&background=1A0B2E&border=7C3AED&stroke=BF00FF&ring=E879F9&fire=BF00FF&currStreakNum=FFFFFF&sideNums=E9D5FF&currStreakLabel=E879F9&sideLabels=C4B5FD&dates=A78BFA" alt="Sequência de contribuições" width="40%">
 </p>
 
 ## Formação

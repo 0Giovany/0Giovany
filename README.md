@@ -39,13 +39,13 @@ Busco uma oportunidade de **estágio ou júnior em TI**.
 ## GitHub em números
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=0Giovany&theme=midnight-purple" alt="Estatísticas do GitHub" width="32%">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=0Giovany&theme=midnight-purple" alt="Linguagens por repositório" width="32%">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=0Giovany&theme=midnight-purple&timeZone=America/Sao_Paulo" alt="Horários de commits" width="32%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=0Giovany&theme=dracula" alt="Estatísticas do GitHub" width="32%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=0Giovany&theme=dracula" alt="Linguagens por repositório" width="32%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=0Giovany&theme=dracula&timeZone=America/Sao_Paulo" alt="Horários de commits" width="32%">
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0Giovany&theme=midnight-purple" alt="Detalhes do perfil e contribuições" width="58%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0Giovany&theme=dracula" alt="Detalhes do perfil e contribuições" width="58%">
   <img src="https://streak-stats.demolab.com/?user=0Giovany&locale=pt_BR&background=1A0B2E&border=7C3AED&stroke=BF00FF&ring=E879F9&fire=BF00FF&currStreakNum=FFFFFF&sideNums=E9D5FF&currStreakLabel=E879F9&sideLabels=C4B5FD&dates=A78BFA" alt="Sequência de contribuições" width="40%">
 </p>
 

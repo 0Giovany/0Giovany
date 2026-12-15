@@ -10,13 +10,13 @@
 giovany@security:~$ cat sobre.txt
 
 Estudante de Ciência da Computação
-(Anhembi Morumbi) e de Defesa Cibernética
-(FATEC Jundiaí). Técnico em Informática
-para Internet.
+(Anhembi Morumbi) e de Defesa
+Cibernética (FATEC Jundiaí).
+Técnico em Informática para Internet.
 
-Projetos práticos: sistemas web, automação
-em Python, banco de dados, infraestrutura
-e segurança.
+Projetos práticos: sistemas web,
+automação em Python, banco de dados,
+infraestrutura e segurança.
 
 Busco estágio ou júnior em TI.
 ```
@@ -51,8 +51,8 @@ alertas e trilha de auditoria.
 ## `> ./estatisticas.sh`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=0Giovany&show_icons=true&locale=pt-br&bg_color=050805&title_color=00FF41&icon_color=A855F7&text_color=E6EDF3&border_color=00FF41" alt="Estatísticas do GitHub" width="49%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0Giovany&layout=compact&locale=pt-br&bg_color=050805&title_color=00FF41&text_color=E6EDF3&border_color=00FF41" alt="Linguagens mais usadas" width="49%">
+  <img src="https://github-readme-stats.vercel.app/api?username=0Giovany&show_icons=true&locale=pt-br&bg_color=050805&title_color=00FF41&icon_color=A855F7&text_color=E6EDF3&border_color=00FF41" alt="Estatísticas do GitHub" width="85%">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0Giovany&layout=compact&locale=pt-br&bg_color=050805&title_color=00FF41&text_color=E6EDF3&border_color=00FF41" alt="Linguagens mais usadas" width="85%">
 </p>
 
 <p align="center">

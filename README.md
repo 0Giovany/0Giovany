@@ -61,15 +61,9 @@ alertas e trilha de auditoria.
 
 ## `> cat formacao.txt`
 
-- **Bacharelado em Ciência da Computação** — Anhembi Morumbi · previsão de conclusão: 2º semestre de 2028
-- **Tecnologia em Defesa Cibernética** — FATEC Jundiaí · previsão de conclusão: 1º semestre de 2028
+- **Bacharelado em Ciência da Computação** — Anhembi Morumbi · 4º de 8 semestres · previsão de conclusão: 2º semestre de 2028
+- **Tecnologia em Defesa Cibernética** — FATEC Jundiaí · 4º de 6 semestres · previsão de conclusão: 1º semestre de 2028
 - **Técnico em Informática para Internet** — Escola Sequencial · concluído
-
-## `> tail -f estudos.log`
-
-- Operações de segurança e triagem de incidentes (SOC)
-- Banco de dados e SQL, do básico ao avançado
-- Desenvolvimento web e automação de tarefas com Python
 
 ---
 

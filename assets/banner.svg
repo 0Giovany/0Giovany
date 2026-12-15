@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Giovany Guedes Moreno — Tecnologia da Informação">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07000f"/>
+      <stop offset="0.55" stop-color="#160033"/>
+      <stop offset="1" stop-color="#2b0057"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="0.55" stop-color="#bf00ff"/>
+      <stop offset="1" stop-color="#e879f9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.55">
+      <stop offset="0" stop-color="#bf00ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#bf00ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#a855f7" stroke-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <rect width="1200" height="300" fill="url(#glow)"/>
+  <rect x="0" y="0" width="1200" height="6" fill="url(#accent)"/>
+  <rect x="0" y="294" width="1200" height="6" fill="url(#accent)"/>
+
+  <circle cx="1015" cy="82" r="118" fill="none" stroke="#bf00ff" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="1015" cy="82" r="82" fill="none" stroke="#e879f9" stroke-opacity="0.45" stroke-width="2"/>
+  <circle cx="1015" cy="82" r="44" fill="none" stroke="#a855f7" stroke-opacity="0.65" stroke-width="2"/>
+  <path d="M0 252 C 220 205, 360 292, 590 238 S 980 178, 1200 226" fill="none" stroke="url(#accent)" stroke-width="3" stroke-opacity="0.8"/>
+
+  <text x="72" y="92" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="5" fill="#e879f9">OLÁ, EU SOU</text>
+  <text x="68" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="63" font-weight="800" fill="#ffffff">Giovany Guedes Moreno</text>
+  <text x="72" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="600" fill="#d8b4fe">Desenvolvimento · Suporte · Infraestrutura · Redes · Segurança</text>
+  <text x="72" y="242" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#c4b5fd">Ciência da Computação + Defesa Cibernética</text>
+</svg>

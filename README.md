@@ -9,14 +9,16 @@
 ```console
 giovany@security:~$ cat sobre.txt
 
-Estudante de Ciência da Computação (Anhembi Morumbi) e de Defesa
-Cibernética (FATEC Jundiaí), com formação técnica em Informática
+Estudante de Ciência da Computação
+(Anhembi Morumbi) e de Defesa Cibernética
+(FATEC Jundiaí). Técnico em Informática
 para Internet.
 
-Construo projetos práticos para aplicar o que estudo: sistemas web,
-automação em Python, banco de dados, infraestrutura e segurança.
+Projetos práticos: sistemas web, automação
+em Python, banco de dados, infraestrutura
+e segurança.
 
-Busco uma oportunidade de estágio ou júnior em TI.
+Busco estágio ou júnior em TI.
 ```
 
 ## `> stack`
@@ -32,21 +34,29 @@ Busco uma oportunidade de estágio ou júnior em TI.
 
 ## `> ls projetos/`
 
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| [HelpDesk TI](../helpdesk-ti) | Sistema web de chamados com login por perfil, prioridade, SLA, histórico de comentários e dashboard | Python · Flask · SQLite · HTML/CSS |
-| [ITProjeto](../ITProjeto) | Sistema de cadastro de usuários e controle de acessos com validade, alertas e trilha de auditoria | Python · Flask · SQLite · HTML/CSS |
+### [HelpDesk TI](../helpdesk-ti)
+
+Sistema web de chamados com login por perfil, prioridade, SLA,
+histórico de comentários e dashboard.
+
+`Python` · `Flask` · `SQLite` · `HTML/CSS`
+
+### [ITProjeto](../ITProjeto)
+
+Sistema de cadastro de usuários e controle de acessos com validade,
+alertas e trilha de auditoria.
+
+`Python` · `Flask` · `SQLite` · `HTML/CSS`
 
 ## `> ./estatisticas.sh`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=0Giovany&show_icons=true&locale=pt-br&bg_color=050805&title_color=00FF41&icon_color=A855F7&text_color=E6EDF3&border_color=00FF41" alt="Estatísticas do GitHub" height="170">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0Giovany&layout=compact&locale=pt-br&bg_color=050805&title_color=00FF41&text_color=E6EDF3&border_color=00FF41" alt="Linguagens mais usadas" height="170">
+  <img src="https://github-readme-stats.vercel.app/api?username=0Giovany&show_icons=true&locale=pt-br&bg_color=050805&title_color=00FF41&icon_color=A855F7&text_color=E6EDF3&border_color=00FF41" alt="Estatísticas do GitHub" width="49%">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0Giovany&layout=compact&locale=pt-br&bg_color=050805&title_color=00FF41&text_color=E6EDF3&border_color=00FF41" alt="Linguagens mais usadas" width="49%">
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0Giovany&theme=monokai" alt="Contribuições ao longo do tempo" width="58%">
-  <img src="https://streak-stats.demolab.com/?user=0Giovany&locale=pt_BR&background=050805&border=00FF41&stroke=00FF41&ring=A855F7&fire=00FF41&currStreakNum=FFFFFF&sideNums=E6EDF3&currStreakLabel=00FF41&sideLabels=9FB3A8&dates=8B949E" alt="Sequência de contribuições" width="40%">
+  <img src="https://streak-stats.demolab.com/?user=0Giovany&locale=pt_BR&background=050805&border=00FF41&stroke=00FF41&ring=A855F7&fire=00FF41&currStreakNum=FFFFFF&sideNums=E6EDF3&currStreakLabel=00FF41&sideLabels=9FB3A8&dates=8B949E" alt="Sequência de contribuições" width="72%">
 </p>
 
 ## `> cat formacao.txt`

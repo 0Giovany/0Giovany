@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=720&lines=Programa%C3%A7%C3%A3o+e+seguran%C3%A7a+da+informa%C3%A7%C3%A3o;Python+%C2%B7+SQL+%C2%B7+Linux+%C2%B7+Redes;Construindo+projetos+reais+e+testados" alt="Programação e segurança da informação">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=720&lines=Python+%C2%B7+JavaScript+%C2%B7+SQL;HTML+%C2%B7+CSS+%C2%B7+Linux;Flask+%C2%B7+MySQL+%C2%B7+Git" alt="Python, JavaScript, SQL, HTML, CSS, Linux, Flask, MySQL e Git">
 </p>
 
 ```console

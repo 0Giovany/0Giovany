@@ -2,6 +2,10 @@
   <img src="assets/banner.svg" alt="Giovany Guedes Moreno — Tecnologia da Informação" width="100%">
 </p>
 
+<p align="center">
+  <img src="https://cdn.simpleicons.org/github/ffffff" alt="GitHub" width="92">
+</p>
+
 Estudante de **Ciência da Computação** (Anhembi Morumbi) e de **Defesa
 Cibernética** (FATEC Jundiaí), com formação técnica em Informática para
 Internet. Construo projetos práticos para aplicar o que estudo: sistemas
